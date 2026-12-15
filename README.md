@@ -7,10 +7,10 @@ I study **penetration testing** and **network engineering**. I build web challen
 ### Security tools and skills
 
 <p>
-  <img src="assets/kali-linux.svg" width="128" alt="Kali Linux">
-  <img src="assets/ubuntu.svg" width="112" alt="Ubuntu">
-  <img src="assets/nmap.svg" width="106" alt="Nmap">
-  <img src="assets/firewall.svg" width="150" alt="Firewall rules">
+  <img src="assets/kali-linux.svg" width="28" height="28" alt="Kali Linux" title="Kali Linux"> &nbsp;
+  <img src="assets/ubuntu.svg" width="28" height="28" alt="Ubuntu" title="Ubuntu"> &nbsp;
+  <img src="assets/nmap.svg" width="28" height="28" alt="Nmap" title="Nmap"> &nbsp;
+  <img src="assets/firewall.svg" width="28" height="28" alt="Firewall rules" title="Firewall rules">
 </p>
 
 ### About me
