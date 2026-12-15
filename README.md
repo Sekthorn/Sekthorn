@@ -13,11 +13,11 @@ I study **penetration testing** and **network engineering**. I build web challen
   <img src="assets/firewall.svg" width="150" alt="Firewall rules">
 </p>
 
-### Selected work
+### About me
 
-- **[WebSec CTF](https://github.com/Sekthorn/CTF-Platform-)** — 100 challenges in isolated Docker labs, with side-by-side examples of vulnerable and patched code.
-- **[Huawei Network Labs](https://github.com/Sekthorn/Huawei-Network-Labs)** — I use eNSP to practice routing, network segmentation and access control.
-- **[AWS VPC Lab](https://github.com/Sekthorn/cc-GIC-e20220341/tree/main/cc-lab-e20220341/lab4)** — I compared how EC2 instances reach the internet from public and private subnets.
+In my **EVE-NG** lab, I build network infrastructure for small and medium-sized enterprises (SMEs). I also design enterprise networks for **high availability (HA)** so services can stay online if a device or link fails.
+
+I follow the **Penetration Testing Execution Standard (PTES)** to identify vulnerabilities and configuration weaknesses. I also use AI to assist with **web application penetration testing**.
 
 <p align="center">
   <img src="assets/tools.svg" width="396" alt="Linux, Bash, Python, Git, Docker, TypeScript, React, Vue, NestJS and Redis. TypeScript and Vue account for most of my public code.">
