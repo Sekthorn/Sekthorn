@@ -1,6 +1,6 @@
 ## Sek Thorn
 
-I study **penetration testing** and **network engineering**. I build web challenges that show how to fix each bug, and I use virtual networks to test which connections a firewall allows.
+I study **Cybersecurity* and **network engineering**. I build web challenges that show how to fix each bug, and I use virtual networks to test which connections a firewall allows.
 
 [Portfolio ↗](https://sekthorn.me/) &nbsp; · &nbsp; [Repositories](https://github.com/Sekthorn?tab=repositories) &nbsp; · &nbsp; [Email me](mailto:rtyuqwe43@gmail.com)
 
